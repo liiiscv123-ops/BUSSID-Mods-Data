@@ -1,0 +1,20 @@
+[
+  {
+    "id": "toyota_camry_2025_lhd",
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 2025,
+    "steering": "LHD",
+    "image": "https://i.imgur.com/1.jpg",
+    "downloadUrl": "https://www.mediafire.com/file/1.bussidmod/file"
+  },
+  {
+    "id": "bmw_m5_2024_lhd",
+    "brand": "BMW",
+    "model": "M5",
+    "year": 2024,
+    "steering": "LHD",
+    "image": "https://i.imgur.com/2.jpg",
+    "downloadUrl": "https://www.mediafire.com/file/2.bussidmod/file"
+  }
+]
